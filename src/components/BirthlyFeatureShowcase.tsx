@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { assetPath } from "../lib/site";
 
-type Slide = "push" | "card";
+const order = ["push", "widget", "card"] as const;
+type Slide = typeof order[number];
 
 const SLIDE_DURATION = 8000;
 const PROGRESS_TICK = 50;
@@ -11,8 +12,13 @@ const PROGRESS_TICK = 50;
 const slides = {
   push: {
     eyebrow: "Um lembrete na hora certa",
-    title: "Push notifications para lembrar.",
-    description: "O Birthly lembra você das datas importantes para que o cuidado não dependa só da memória.",
+    title: "Um aviso no dia do aniversário.",
+    description: "A notificação mostra quem faz aniversário hoje. Toque para abrir o Birthly e preparar sua mensagem.",
+  },
+  widget: {
+    eyebrow: "Widget do Birthly",
+    title: "Na sua tela inicial.",
+    description: "Veja quem faz aniversário hoje e quantos dias faltam para a próxima comemoração. O widget acompanha o modo claro ou escuro do celular.",
   },
   card: {
     eyebrow: "Uma lembrança para compartilhar",
@@ -25,24 +31,45 @@ export function BirthlyFeatureShowcase() {
   const [slide, setSlide] = useState<Slide>("push");
   const [elapsed, setElapsed] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const stage = useRef<HTMLDivElement>(null);
+  const video = useRef<HTMLVideoElement>(null);
+  const [visible, setVisible] = useState(false);
   const current = slides[slide];
   const progress = Math.min((elapsed / SLIDE_DURATION) * 100, 100);
 
   useEffect(() => {
-    if (isPaused) return;
+    const element = stage.current;
+    if (!element) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setVisible(entry.intersectionRatio >= 0.25),
+      { threshold: 0.25 },
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const player = video.current;
+    if (!player) return;
+    if (!visible || isPaused) player.pause();
+    else if (!player.ended) void player.play().catch(() => {});
+  }, [visible, isPaused, slide]);
+
+  useEffect(() => {
+    if (!visible || isPaused) return;
 
     const timer = window.setInterval(() => {
       setElapsed((value) => Math.min(value + PROGRESS_TICK, SLIDE_DURATION));
     }, PROGRESS_TICK);
 
     return () => window.clearInterval(timer);
-  }, [isPaused]);
+  }, [isPaused, visible]);
 
   useEffect(() => {
     if (elapsed < SLIDE_DURATION) return;
 
     setElapsed(0);
-    setSlide((value) => value === "push" ? "card" : "push");
+    setSlide((value) => order[(order.indexOf(value) + 1) % order.length]);
   }, [elapsed]);
 
   const pausePresentation = (event: React.PointerEvent<HTMLDivElement>) => {
@@ -66,6 +93,7 @@ export function BirthlyFeatureShowcase() {
       </div>
 
       <div
+        ref={stage}
         className={"birthday-card-stage" + (isPaused ? " is-paused" : "")}
         onPointerDown={pausePresentation}
         onPointerUp={resumePresentation}
@@ -75,14 +103,21 @@ export function BirthlyFeatureShowcase() {
         {slide === "push" ? (
           <video
             key="push"
+            ref={video}
             className="birthday-feature-media birthday-feature-video"
             src={assetPath("/birthday/examples/push-notification.mp4")}
-            autoPlay
+            poster={assetPath("/birthday/examples/push-preview.webp")}
+            autoPlay={visible && !isPaused}
             muted
             playsInline
             preload="auto"
-            aria-label="Demonstração das notificações push do Birthly"
+            aria-label="Demonstração do widget e da notificação de aniversário do Birthly"
           />
+        ) : slide === "widget" ? (
+          <div className="birthday-widget-examples">
+            <img src={assetPath("/birthday/examples/widget-medium.webp")} alt="Widget claro mostrando o aniversário de Leandro Paes hoje" />
+            <img src={assetPath("/birthday/examples/widget-medium-dark.webp")} alt="Widget escuro mostrando o aniversário de Ana Lima em três dias" />
+          </div>
         ) : (
           <img
             key="card"
@@ -97,7 +132,7 @@ export function BirthlyFeatureShowcase() {
         <div
           className="birthday-feature-progress"
           role="progressbar"
-          aria-label={slide === "push" ? "Tempo da feature de notificações push" : "Tempo da feature de cartão compartilhado"}
+          aria-label={`Progresso • ${current.eyebrow}`}
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={Math.round(progress)}

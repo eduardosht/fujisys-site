@@ -107,3 +107,19 @@ html:has(.home-hero),html:has(.birthday-page){scroll-snap-type:y mandatory;scrol
 @media(max-width:850px){.birthday-feature-controller{bottom:2rem;width:100%}}
 .birthday-page .official-links{min-height:0;align-items:center;padding:clamp(2rem,4vw,4rem)}
 @media(max-width:850px){.birthday-page .official-links{align-items:start;min-height:0}}
+
+/* Birthly app identity and native widget previews */
+.birthly-app-icon{width:.89em;height:.89em;vertical-align:-.08em;margin-right:.18em;border-radius:22%;box-shadow:0 .05em .12em rgba(11,38,37,.14)}
+.birthday-hero h1,.product-card[data-product="birthly"] h3{max-width:none;white-space:nowrap}
+.birthday-widget-examples{display:grid;grid-template-rows:repeat(2,minmax(0,1fr));justify-items:center;gap:clamp(12px,3vh,28px);height:100%;width:min(100%,460px);min-height:0}
+.birthday-widget-examples img{width:100%;height:100%;min-height:0;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(11,38,37,.10))}
+@media(max-width:580px){
+  .birthday-hero h1,.product-card[data-product="birthly"] h3{font-size:clamp(2rem,11vw,3.5rem)}
+}
+@media(max-width:850px){
+  .birthday-page .birthday-card-showcase{height:auto;min-height:100svh;overflow:visible;padding-block:3rem 5rem}
+  .birthday-feature-showcase-content{gap:1.5rem}
+  .birthday-feature-copy h2{max-width:18ch;margin-bottom:.75rem}
+  .birthday-feature-copy p:last-child{margin-bottom:0}
+  .birthday-card-stage{height:clamp(280px,50svh,480px)}
+}
