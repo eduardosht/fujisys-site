@@ -11,7 +11,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   background: #fff;
-  box-shadow: 0 28px 80px rgba(34, 26, 90, .08);
+  box-shadow: 0 28px 80px rgba(11, 38, 37, .08);
 }
 
 .eyebrow {
@@ -33,7 +33,7 @@
 .detail {
   max-width: 48ch;
   margin-bottom: 2.5rem;
-  color: #45444c;
+  color: var(--muted);
   font-size: 1.12rem;
   line-height: 1.65;
 }

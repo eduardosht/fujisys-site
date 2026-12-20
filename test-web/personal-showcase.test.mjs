@@ -15,8 +15,8 @@ test('personal showcase image and favicon assets meet their contracts', () => {
   assert.equal(existsSync(iconPath), true, 'favicon exists');
   const icon = readFileSync(iconPath, 'utf8');
   assert.match(icon, /viewBox/);
-  assert.match(icon, /#8d485a/i);
-  assert.match(icon, /#fdc7cc/i);
+  assert.match(icon, /#075b53/i);
+  assert.match(icon, /#dcf3e9/i);
 });
 
 test('Birthly showcase presents its card example semantically', () => {

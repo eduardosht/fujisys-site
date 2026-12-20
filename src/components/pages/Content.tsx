@@ -27,9 +27,9 @@ export function HomePage() {
 
     <Reveal delay={160}><section className="section products" id="produtos" aria-labelledby="products-title">
       <header className="section-heading"><p className="section-index">02 — Produtos</p><h2 id="products-title">Dá uma olhada nas soluções.</h2></header>
-      {PRODUCT_CATALOG.map((product) => <Link className="product-card" href={product.href} key={product.id}>
+      {PRODUCT_CATALOG.map((product) => <Link className="product-card" data-product={product.id} href={product.href} key={product.id}>
         <div className="birthday-product-art">
-          <img className="birthday-logo" src={assetPath("/birthday/app-icon.png")} alt="" />
+          <img className="birthday-logo" src={assetPath("/birthday/tangerine-cake.webp")} alt="" />
           <LottiePlayer className="product-lottie" src={assetPath("/birthday/lotties/present.lottie")} />
         </div>
         <div className="product-copy"><p className="eyebrow">Meu primeiro produto</p><h3>{product.name}</h3><p className="product-tagline">{product.eyebrow}</p><p>{product.description}</p><span className="card-link">Conheça o {product.name} <Arrow /></span></div>
@@ -44,7 +44,7 @@ export function BirthdayPage() {
   return <div className="birthday-page">
     <section className="hero birthday-hero">
       <Reveal className="hero-copy layered-reveal"><p className="eyebrow coral">Um produto Fuji Sys</p><h1>{BIRTHLY_PRODUCT.name}</h1><p className="birthday-lead">Datas importantes merecem mais do que depender da memória.</p><p className="lede">Um jeito simples e cuidadoso de organizar aniversários e manter pessoas queridas por perto.</p><div className="actions"><Link className="button coral-button" href={BIRTHLY_PRODUCT.linkRoutes.support()}>Preciso de ajuda</Link><Link className="text-link" href={BIRTHLY_PRODUCT.linkRoutes.privacy()}>Ver privacidade <Arrow /></Link></div></Reveal>
-      <Reveal className="birthday-stage-reveal" delay={160}><div className="birthday-stage"><img className="birthday-hero-logo" src={assetPath("/birthday/app-icon.png")} alt="Ícone do aplicativo Birthly" /><LottiePlayer className="celebration-lottie" src={assetPath("/birthday/lotties/celebration.lottie")} /><span className="confetti c1" /><span className="confetti c2" /><span className="confetti c3" /></div></Reveal>
+      <Reveal className="birthday-stage-reveal" delay={160}><div className="birthday-stage"><img className="birthday-hero-logo" src={assetPath("/birthday/tangerine-cake.webp")} alt="Bolo de aniversário do Birthly com vela acesa" /><LottiePlayer className="celebration-lottie" src={assetPath("/birthday/lotties/celebration.lottie")} /><span className="confetti c1" /><span className="confetti c2" /><span className="confetti c3" /></div></Reveal>
     </section>
     <Reveal><section className="birthday-statement section"><p className="section-index">Por que Birthly</p><h2>Lembrar também é uma forma de cuidar.</h2><p>O Birthly reúne o essencial em uma experiência tranquila, para que as datas que importam estejam sempre ao seu alcance.</p></section></Reveal>
     <Reveal><section className="birthday-card-showcase section" aria-labelledby="birthday-card-title"><BirthlyFeatureShowcase /></section></Reveal>
