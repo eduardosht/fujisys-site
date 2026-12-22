@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/wordguide/",
+      "destination": "/wordly/",
+      "permanent": true
+    },
+    {
+      "source": "/wordguide/privacy/",
+      "destination": "/wordly/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/wordguide/terms/",
+      "destination": "/wordly/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/wordguide/support/",
+      "destination": "/wordly/support/",
+      "permanent": true
+    },
+    {
       "source": "/wordguide",
       "destination": "/wordly/",
       "permanent": true
