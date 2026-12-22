@@ -1,3 +1,4 @@
+import { SUPPORT_EMAIL } from "../../site/contact.ts";
 import { BIRTHLY_LINK_ROUTES, BIRTHLY_ROUTES } from "./routes.ts";
 
 export const BIRTHLY_PRODUCT_CONFIG = {
@@ -10,7 +11,7 @@ export const BIRTHLY_PRODUCT_CONFIG = {
   routes: BIRTHLY_ROUTES,
   linkRoutes: BIRTHLY_LINK_ROUTES,
   support: {
-    email: "contato@fujisys.com.br",
+    email: SUPPORT_EMAIL,
   },
 } as const;
 

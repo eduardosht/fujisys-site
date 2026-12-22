@@ -1,3 +1,4 @@
+import { SUPPORT_EMAIL } from "../site/contact.ts";
 import {
   INSTITUTIONAL_LINK_ROUTES,
   INSTITUTIONAL_ROUTE_PATHS,
@@ -12,6 +13,10 @@ export type RoutePath =
   | "/"
   | "/privacy/"
   | "/support/"
+  | "/wordguide/"
+  | "/wordguide/support/"
+  | "/wordguide/privacy/"
+  | "/wordguide/terms/"
   | "/birthly/"
   | "/birthly/terms/"
   | "/birthly/privacy/"
@@ -31,7 +36,7 @@ export function siteAssetPath(path: `/${string}`): string {
 
 export const SITE = {
   name: "Fuji Sys",
-  email: "contato@fujisys.com.br",
+  email: SUPPORT_EMAIL,
   routes: {
     home: INSTITUTIONAL_ROUTE_PATHS.home,
     birthday: BIRTHLY_ROUTE_PATHS.home.replace(/\/$/, ""),

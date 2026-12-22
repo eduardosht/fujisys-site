@@ -123,3 +123,29 @@ html:has(.home-hero),html:has(.birthday-page){scroll-snap-type:y mandatory;scrol
   .birthday-feature-copy p:last-child{margin-bottom:0}
   .birthday-card-stage{height:clamp(280px,50svh,480px)}
 }
+
+/* Product directory and studio principles */
+html:has(.home-hero) { scroll-snap-type: y proximity; }
+.max10 { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+.max10 h3 { font-size: clamp(1.65rem, 3vw, 2.4rem); margin: 0 0 1rem; }
+.max10 h3 strong { color: var(--electric-dark); }
+.max10 p { max-width: 53ch; color: #48474e; font-size: 1.1rem; line-height: 1.7; }
+.product-card + .product-card { margin-top: 2rem; }
+.product-card[data-product="wordguide"] { background: #eee9fc; min-width: 0; }
+.product-card[data-product="wordguide"] h3 { font-size: clamp(2.2rem, 5.45vw, 5rem); white-space: nowrap; }
+.product-card[data-product="wordguide"] :is(.eyebrow,.card-link) { color: #483882; }
+.wordguide-icon { width: .89em; height: .89em; vertical-align: -.08em; margin-right: .18em; border-radius: 22%; box-shadow: 0 .05em .12em #22194426; }
+@media(max-width:850px) {
+  .site-header { flex-wrap: wrap; gap: 1rem; padding-block: 1.3rem; }
+  .site-footer nav { gap: 1rem; }
+  .product-card[data-product="wordguide"] h3 { font-size: clamp(1.9rem, 10.2vw, 4rem); }
+  .product-card[data-product="wordguide"] .product-copy { padding-inline: clamp(1.25rem,6vw,3rem); }
+}
+@media (max-width: 580px) {
+  .site-header nav { width: 100%; gap: .75rem .55rem; justify-content: space-between; }
+  .site-header nav a { font-size: clamp(.75rem,3.3vw,.84rem); }
+  .home-hero .orbit-one { animation: none; }
+}
+@media (max-width: 350px) {
+  .site-header nav { justify-content: flex-start; column-gap: 1.1rem; }
+}

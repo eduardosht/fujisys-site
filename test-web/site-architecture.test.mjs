@@ -10,11 +10,18 @@ import {
 import {
   BIRTHLY_PRODUCT,
   PRODUCT_CATALOG,
+  WORDGUIDE_PRODUCT,
 } from '../src/products/catalog.ts';
 import { BIRTHLY_ROUTES } from '../src/products/birthly/routes.ts';
 
-test('registers Birthly once with a unique typed product identity', () => {
-  assert.equal(PRODUCT_CATALOG.length, 1);
+test('registers each product once with its own identity', () => {
+  assert.deepEqual(PRODUCT_CATALOG, [BIRTHLY_PRODUCT, WORDGUIDE_PRODUCT]);
+  assert.equal(WORDGUIDE_PRODUCT.support.email, BIRTHLY_PRODUCT.support.email);
+  for (const key of ['home', 'privacy', 'terms', 'support']) {
+    const path = key === 'home' ? '/wordguide/' : `/wordguide/${key}/`;
+    assert.equal(WORDGUIDE_PRODUCT.linkRoutes[key](), path);
+    assert.equal(WORDGUIDE_PRODUCT.routes[key](), buildSiteRoute(path));
+  }
   assert.equal(PRODUCT_CATALOG[0], BIRTHLY_PRODUCT);
   assert.equal(BIRTHLY_PRODUCT.id, 'birthly');
   assert.equal(BIRTHLY_PRODUCT.slug, 'birthly');

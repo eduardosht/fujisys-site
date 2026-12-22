@@ -13,6 +13,11 @@ if (packageJson.scripts?.start === "next start") {
 }
 
 const expectedFiles = [
+  "wordguide/index.html",
+  "wordguide/support/index.html",
+  "wordguide/privacy/index.html",
+  "wordguide/terms/index.html",
+
   "index.html",
   "privacy/index.html",
   "support/index.html",
@@ -132,6 +137,11 @@ if (process.env.REQUIRE_BIRTHLY_DOWNLOAD_LINKS === "1") {
 }
 
 const requiredTitles = {
+  "wordguide/index.html": "WordGuide — Vocabulário na tela bloqueada | Fuji Sys",
+  "wordguide/support/index.html": "Suporte do WordGuide | Fuji Sys",
+  "wordguide/privacy/index.html": "Política de privacidade do WordGuide | Fuji Sys",
+  "wordguide/terms/index.html": "Termos de uso do WordGuide | Fuji Sys",
+
   "index.html": "Fuji Sys — Soluções digitais com propósito",
   "privacy/index.html": "Política de Privacidade | Fuji Sys",
   "support/index.html": "Suporte | Fuji Sys",

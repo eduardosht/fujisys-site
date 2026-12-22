@@ -4,7 +4,8 @@ import { LottiePlayer } from "../LottiePlayer";
 import { Reveal } from "../Reveal";
 import { BirthlyFeatureShowcase } from "../BirthlyFeatureShowcase";
 import { assetPath, INSTITUTIONAL_SITE, siteAssetPath } from "../../lib/site";
-import { BIRTHLY_PRODUCT, PRODUCT_CATALOG } from "../../products/catalog";
+import { WordGuideArt } from "../../products/wordguide/WordGuideArt";
+import { BIRTHLY_PRODUCT, PRODUCT_CATALOG, WORDGUIDE_PRODUCT } from "../../products/catalog";
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
 
@@ -21,18 +22,24 @@ export function HomePage() {
     </section>
 
     <Reveal delay={80}><section className="statement section" id="empresa">
-      <p className="section-index">01 — Empresa</p>
-      <div><h2>Algumas ideias começam numa necessidade. Outras começam numa conversa.</h2><p>Escuto, experimento e crio soluções que tornam a vida um pouco mais leve.</p></div>
+      <p className="section-index">01 — Quem somos</p>
+      <div><h2>Algumas ideias começam numa necessidade. Outras começam numa conversa.</h2><p>Escuto, experimento e crio soluções que tornam a vida um pouco mais leve.</p>
+        <section className="max10" aria-labelledby="max10-title">
+          <h3 id="max10-title">Metodologia <strong>Max10</strong></h3>
+          <p>Crio aplicativos minimalistas para resolver um problema de cada vez. Antes de incluir um recurso, pergunto se ele torna a tarefa mais simples.</p>
+          <p>O mesmo vale para o preço. A proposta é cobrar só o necessário para manter cada app funcionando, com um limite de <strong>R$ 10,00 por mês</strong>. Nos planos anuais, esse limite vale para o custo mensal equivalente.</p>
+        </section>
+      </div>
     </section></Reveal>
 
     <Reveal delay={160}><section className="section products" id="produtos" aria-labelledby="products-title">
       <header className="section-heading"><p className="section-index">02 — Produtos</p><h2 id="products-title">Dá uma olhada nas soluções.</h2></header>
       {PRODUCT_CATALOG.map((product) => <Link className="product-card" data-product={product.id} href={product.href} key={product.id}>
-        <div className="birthday-product-art">
+        {product.id === WORDGUIDE_PRODUCT.id ? <WordGuideArt /> : <div className="birthday-product-art">
           <img className="birthday-logo" src={assetPath("/birthday/tangerine-cake.webp")} alt="" />
           <LottiePlayer className="product-lottie" src={assetPath("/birthday/lotties/present.lottie")} />
-        </div>
-        <div className="product-copy"><p className="eyebrow">Meu primeiro produto</p><h3>{product.id === BIRTHLY_PRODUCT.id && <img className="birthly-app-icon" src={assetPath("/birthday/app-icon.png")} alt="" />}{product.name}</h3><p className="product-tagline">{product.eyebrow}</p><p>{product.description}</p><span className="card-link">Conheça o {product.name} <Arrow /></span></div>
+        </div>}
+        <div className="product-copy"><p className="eyebrow">{product.id === BIRTHLY_PRODUCT.id ? "Meu primeiro produto" : "Vocabulário"}</p><h3>{product.id === BIRTHLY_PRODUCT.id ? <img className="birthly-app-icon" src={assetPath("/birthday/app-icon.png")} alt="" /> : <img className="wordguide-icon" src={siteAssetPath("/wordguide/app-icon.png")} alt="" />}{product.name}</h3><p className="product-tagline">{product.eyebrow}</p><p>{product.description}</p><span className="card-link">Conheça o {product.name} <Arrow /></span></div>
       </Link>)}
     </section></Reveal>
 
@@ -116,14 +123,22 @@ export function InstitutionalPrivacyPage() {
     <section><h2>1. Escopo</h2><p>Esta política descreve as práticas institucionais da Fuji Sys para informações recebidas por nossos canais de contato e pelo site.</p></section>
     <section><h2>2. Uso das informações</h2><p>Usamos as informações necessárias para responder solicitações, prestar suporte e manter o funcionamento seguro do site. Não vendemos dados pessoais.</p></section>
     <section><h2>3. Seus direitos</h2><p>Para dúvidas, solicitações de acesso ou exclusão de dados relacionados ao seu contato, escreva para <a href={`mailto:${INSTITUTIONAL_SITE.email}?subject=Privacidade%20Fuji%20Sys`}>{INSTITUTIONAL_SITE.email}</a>.</p></section>
+    <section><h2>Privacidade nos aplicativos</h2><ProductLinks page="privacy" /></section>
     <aside className="legal-note">Este texto descreve as práticas operacionais informadas pela Fuji Sys e não constitui parecer jurídico.</aside>
   </LegalLayout></div>;
+}
+
+function ProductLinks({ page }: { page: "support" | "privacy" }) {
+  return <div className="link-list">{PRODUCT_CATALOG.map(product =>
+    <Link key={product.id} href={product.linkRoutes[page]()}>{product.name} <Arrow /></Link>
+  )}</div>;
 }
 
 export function InstitutionalSupportPage() {
   const mailto = `mailto:${INSTITUTIONAL_SITE.email}?subject=Contato%20Fuji%20Sys`;
   return <div className="support-page">
     <section className="support-hero"><Reveal className="layered-reveal"><p className="eyebrow">Fuji Sys · Suporte</p><h1>Como podemos ajudar?</h1><p className="lede">Conte o que você precisa e encaminharemos sua mensagem para o canal adequado.</p><a className="button" href={mailto}>Enviar e-mail <Arrow /></a></Reveal><Reveal delay={160}><aside className="support-card"><p>Canal de atendimento</p><a href={mailto}>{INSTITUTIONAL_SITE.email}</a><span>Responderemos assim que possível.</span></aside></Reveal></section>
+    <section className="section"><h2>Suporte por aplicativo</h2><ProductLinks page="support" /></section>
   </div>;
 }
 

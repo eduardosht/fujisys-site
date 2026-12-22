@@ -9,6 +9,11 @@ import { fileURLToPath } from 'node:url';
 const verifier = fileURLToPath(new URL('../scripts/verify-static-output.mjs', import.meta.url));
 const recoveryGuide = fileURLToPath(new URL('../docs/integrations/birthly-password-recovery.md', import.meta.url));
 const titles = {
+  'wordguide/index.html': 'WordGuide — Vocabulário na tela bloqueada | Fuji Sys',
+  'wordguide/support/index.html': 'Suporte do WordGuide | Fuji Sys',
+  'wordguide/privacy/index.html': 'Política de privacidade do WordGuide | Fuji Sys',
+  'wordguide/terms/index.html': 'Termos de uso do WordGuide | Fuji Sys',
+
   'index.html': 'Fuji Sys — Soluções digitais com propósito',
   'privacy/index.html': 'Política de Privacidade | Fuji Sys',
   'support/index.html': 'Suporte | Fuji Sys',
@@ -132,5 +137,5 @@ test('static verifier rejects a title with an extra suffix', () => {
 test('static verifier accepts a complete export', () => {
   const result = verifyFixture();
   assert.equal(result.status, 0, result.stderr);
-  assert.equal(result.stdout, 'Verified 13 static output files and iOS callback contracts.\n');
+  assert.equal(result.stdout, 'Verified 17 static output files and iOS callback contracts.\n');
 });
