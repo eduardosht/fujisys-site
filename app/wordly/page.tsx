@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { Reveal } from "@/src/components/Reveal";
 import { siteAssetPath } from "@/src/lib/site";
-import { WORDGUIDE_PRODUCT as product } from "@/src/products/catalog";
-import { WordGuideArt } from "@/src/products/wordguide/WordGuideArt";
-import styles from "@/src/products/wordguide/wordguide.module.css";
+import { WORDLY_PRODUCT as product } from "@/src/products/catalog";
+import { WordlyArt } from "@/src/products/wordly/WordlyArt";
+import styles from "@/src/products/wordly/wordly.module.css";
 
 export const metadata = {
-  title: "WordGuide — Vocabulário na tela bloqueada | Fuji Sys",
+  title: "Wordly — Vocabulário na tela bloqueada | Fuji Sys",
   description: "Aprenda palavras em português e termos de tecnologia com widgets, histórias e desafios diários no iPhone.",
 };
 
@@ -21,30 +21,30 @@ export default function Page() {
     <section className={styles.hero}>
       <Reveal>
         <p className="eyebrow">Um produto Fuji Sys</p>
-        <h1><img className="wordguide-icon" src={siteAssetPath("/wordguide/app-icon.png")} alt="" />WordGuide</h1>
+        <h1><img className="wordly-icon" src={siteAssetPath("/wordly/app-icon.png")} alt="" />Wordly</h1>
         <p className={styles.tagline}>{product.eyebrow}</p>
-        <p className="lede">Basta olhar a tela bloqueada do iPhone para descobrir uma palavra e seu significado. Abra o WordGuide para ver como usá-la em uma conversa.</p>
+        <p className="lede">Basta olhar a tela bloqueada do iPhone para descobrir uma palavra e seu significado. Abra o Wordly para ver como usá-la em uma conversa.</p>
         <div className="actions">
           <a className="button" href="#recursos">Conhecer o app ↓</a>
           <Link className="text-link" href={product.linkRoutes.support()}>Preciso de ajuda ↗</Link>
         </div>
       </Reveal>
-      <WordGuideArt hero />
+      <WordlyArt hero />
     </section>
     <section className="section" id="recursos" aria-labelledby="recursos-titulo">
-      <p className="section-index">Por dentro do WordGuide</p>
+      <p className="section-index">Por dentro do Wordly</p>
       <h2 id="recursos-titulo">5.000 palavras para explorar no seu ritmo.</h2>
       <div className={styles.showcase}>
         {features.map(([image, title, description, alt]) =>
           <article key={image}>
-            <div><img alt={alt} src={siteAssetPath(`/wordguide/${image}.webp`)} width="640" height="1391" loading="lazy" /></div>
+            <div><img alt={alt} src={siteAssetPath(`/wordly/${image}.webp`)} width="640" height="1391" loading="lazy" /></div>
             <h3>{title}</h3><p>{description}</p>
           </article>
         )}
       </div>
     </section>
     <section className={styles.plans} aria-labelledby="premium">
-      <div><p className="section-index">WordGuide Premium</p><h2 id="premium">Uma assinatura, dois ritmos.</h2></div>
+      <div><p className="section-index">Wordly Premium</p><h2 id="premium">Uma assinatura, dois ritmos.</h2></div>
       <div>
         <p><strong>R$ 9,90 por mês</strong> ou <strong>R$ 79,90 por ano</strong>, com cobrança anual em parcela única. Os dois planos dão acesso aos mesmos recursos.</p>
         <p>Quem tem direito à oferta pode experimentar por 7 dias grátis. A assinatura se renova automaticamente. Para evitar a cobrança, cancele pelo menos 24 horas antes do fim do período.</p>
@@ -52,11 +52,11 @@ export default function Page() {
       </div>
     </section>
     <section className="official-links">
-      <div><p className="eyebrow">WordGuide</p><h2>Informações oficiais</h2></div>
+      <div><p className="eyebrow">Wordly</p><h2>Informações oficiais</h2></div>
       <div className="link-list">
         <Link href={product.linkRoutes.terms()}>Termos de uso ↗</Link>
         <Link href={product.linkRoutes.privacy()}>Política de privacidade ↗</Link>
-        <Link href={product.linkRoutes.support()}>Suporte do WordGuide ↗</Link>
+        <Link href={product.linkRoutes.support()}>Suporte do Wordly ↗</Link>
       </div>
     </section>
   </div>;

@@ -1,15 +1,15 @@
-import { Contact, Document } from "@/src/products/wordguide/Document";
+import { Contact, Document } from "@/src/products/wordly/Document";
 
 export const metadata = {
-  title: "Política de privacidade do WordGuide | Fuji Sys",
-  description: "Entenda o perfil local do WordGuide, os dados da assinatura, as notificações e como falar com a Fuji Sys.",
+  title: "Política de privacidade do Wordly | Fuji Sys",
+  description: "Entenda o perfil local do Wordly, os dados da assinatura, as notificações e como falar com a Fuji Sys.",
 };
 
 export default function Page() {
-  return <Document title="Política de privacidade" intro="Esta política descreve como a Fuji Sys trata as informações de quem usa o WordGuide para iOS com perfil local ou entra em contato com o suporte.">
+  return <Document title="Política de privacidade" intro="Esta política descreve como a Fuji Sys trata as informações de quem usa o Wordly para iOS com perfil local ou entra em contato com o suporte.">
     <section>
       <h2>O que fica no aparelho</h2>
-      <p>O WordGuide usa suas escolhas iniciais, interesses, palavras conhecidas e ajustes de dificuldade para selecionar o vocabulário. O perfil, as listas de favoritas, as palavras ocultadas, os horários e o progresso da Jornada ficam armazenados no dispositivo.</p>
+      <p>O Wordly usa suas escolhas iniciais, interesses, palavras conhecidas e ajustes de dificuldade para selecionar o vocabulário. O perfil, as listas de favoritas, as palavras ocultadas, os horários e o progresso da Jornada ficam armazenados no dispositivo.</p>
       <p>O aplicativo não envia as respostas da Jornada ou as listas de favoritas ao serviço de assinaturas. Não usamos o tempo de leitura, os gestos na tela ou a abertura de uma palavra para criar um perfil de publicidade.</p>
     </section>
     <section>
@@ -20,7 +20,7 @@ export default function Page() {
     </section>
     <section>
       <h2>Widgets, lembretes e compartilhamento</h2>
-      <p>O WordGuide disponibiliza ao widget, no próprio dispositivo, as palavras programadas, as preferências de exibição e a validade do acesso. Os lembretes são agendados localmente com sua permissão. Quem vir a tela bloqueada poderá ler o conteúdo exibido. Para ocultá-lo, remova o widget ou ajuste as prévias de notificações no iOS.</p>
+      <p>O Wordly disponibiliza ao widget, no próprio dispositivo, as palavras programadas, as preferências de exibição e a validade do acesso. Os lembretes são agendados localmente com sua permissão. Quem vir a tela bloqueada poderá ler o conteúdo exibido. Para ocultá-lo, remova o widget ou ajuste as prévias de notificações no iOS.</p>
       <p>Se você decidir compartilhar uma palavra, o iOS encaminha o conteúdo ao aplicativo ou destinatário escolhido. O serviço escolhido trata os dados conforme a própria política.</p>
     </section>
     <section>
@@ -30,7 +30,7 @@ export default function Page() {
     </section>
     <section>
       <h2>Contato e solicitações de privacidade</h2>
-      <p>Para tirar dúvidas ou pedir acesso, correção ou exclusão de informações sob responsabilidade da Fuji Sys, escreva para <Contact privacy />. Informe que usa o WordGuide e descreva o pedido. Podemos solicitar informações adicionais para localizar o registro e confirmar sua identidade.</p>
+      <p>Para tirar dúvidas ou pedir acesso, correção ou exclusão de informações sob responsabilidade da Fuji Sys, escreva para <Contact privacy />. Informe que usa o Wordly e descreva o pedido. Podemos solicitar informações adicionais para localizar o registro e confirmar sua identidade.</p>
     </section>
   </Document>;
 }

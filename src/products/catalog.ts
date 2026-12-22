@@ -1,4 +1,4 @@
-import { WORDGUIDE_PRODUCT_CONFIG } from "./wordguide/config.ts";
+import { WORDLY_PRODUCT_CONFIG } from "./wordly/config.ts";
 import { BIRTHLY_PRODUCT_CONFIG } from "./birthly/config.ts";
 import type { BirthlyRoutes } from "./birthly/routes.ts";
 
@@ -21,6 +21,6 @@ export interface ProductDefinition<TRoutes extends ProductRoutes = ProductRoutes
 
 export const BIRTHLY_PRODUCT: ProductDefinition<BirthlyRoutes> = BIRTHLY_PRODUCT_CONFIG;
 
-export const WORDGUIDE_PRODUCT = WORDGUIDE_PRODUCT_CONFIG satisfies ProductDefinition;
+export const WORDLY_PRODUCT = WORDLY_PRODUCT_CONFIG satisfies ProductDefinition;
 
-export const PRODUCT_CATALOG: readonly ProductDefinition[] = [BIRTHLY_PRODUCT, WORDGUIDE_PRODUCT];
+export const PRODUCT_CATALOG: readonly ProductDefinition[] = [BIRTHLY_PRODUCT, WORDLY_PRODUCT];

@@ -9,10 +9,10 @@ import { fileURLToPath } from 'node:url';
 const verifier = fileURLToPath(new URL('../scripts/verify-static-output.mjs', import.meta.url));
 const recoveryGuide = fileURLToPath(new URL('../docs/integrations/birthly-password-recovery.md', import.meta.url));
 const titles = {
-  'wordguide/index.html': 'WordGuide — Vocabulário na tela bloqueada | Fuji Sys',
-  'wordguide/support/index.html': 'Suporte do WordGuide | Fuji Sys',
-  'wordguide/privacy/index.html': 'Política de privacidade do WordGuide | Fuji Sys',
-  'wordguide/terms/index.html': 'Termos de uso do WordGuide | Fuji Sys',
+  'wordly/index.html': 'Wordly — Vocabulário na tela bloqueada | Fuji Sys',
+  'wordly/support/index.html': 'Suporte do Wordly | Fuji Sys',
+  'wordly/privacy/index.html': 'Política de privacidade do Wordly | Fuji Sys',
+  'wordly/terms/index.html': 'Termos de uso do Wordly | Fuji Sys',
 
   'index.html': 'Fuji Sys — Soluções digitais com propósito',
   'privacy/index.html': 'Política de Privacidade | Fuji Sys',

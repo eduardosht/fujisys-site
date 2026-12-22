@@ -4,8 +4,8 @@ import { LottiePlayer } from "../LottiePlayer";
 import { Reveal } from "../Reveal";
 import { BirthlyFeatureShowcase } from "../BirthlyFeatureShowcase";
 import { assetPath, INSTITUTIONAL_SITE, siteAssetPath } from "../../lib/site";
-import { WordGuideArt } from "../../products/wordguide/WordGuideArt";
-import { BIRTHLY_PRODUCT, PRODUCT_CATALOG, WORDGUIDE_PRODUCT } from "../../products/catalog";
+import { WordlyArt } from "../../products/wordly/WordlyArt";
+import { BIRTHLY_PRODUCT, PRODUCT_CATALOG, WORDLY_PRODUCT } from "../../products/catalog";
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
 
@@ -35,11 +35,11 @@ export function HomePage() {
     <Reveal delay={160}><section className="section products" id="produtos" aria-labelledby="products-title">
       <header className="section-heading"><p className="section-index">02 — Produtos</p><h2 id="products-title">Dá uma olhada nas soluções.</h2></header>
       {PRODUCT_CATALOG.map((product) => <Link className="product-card" data-product={product.id} href={product.href} key={product.id}>
-        {product.id === WORDGUIDE_PRODUCT.id ? <WordGuideArt /> : <div className="birthday-product-art">
+        {product.id === WORDLY_PRODUCT.id ? <WordlyArt /> : <div className="birthday-product-art">
           <img className="birthday-logo" src={assetPath("/birthday/tangerine-cake.webp")} alt="" />
           <LottiePlayer className="product-lottie" src={assetPath("/birthday/lotties/present.lottie")} />
         </div>}
-        <div className="product-copy"><p className="eyebrow">{product.id === BIRTHLY_PRODUCT.id ? "Meu primeiro produto" : "Vocabulário"}</p><h3>{product.id === BIRTHLY_PRODUCT.id ? <img className="birthly-app-icon" src={assetPath("/birthday/app-icon.png")} alt="" /> : <img className="wordguide-icon" src={siteAssetPath("/wordguide/app-icon.png")} alt="" />}{product.name}</h3><p className="product-tagline">{product.eyebrow}</p><p>{product.description}</p><span className="card-link">Conheça o {product.name} <Arrow /></span></div>
+        <div className="product-copy"><p className="eyebrow">{product.id === BIRTHLY_PRODUCT.id ? "Meu primeiro produto" : "Vocabulário"}</p><h3>{product.id === BIRTHLY_PRODUCT.id ? <img className="birthly-app-icon" src={assetPath("/birthday/app-icon.png")} alt="" /> : <img className="wordly-icon" src={siteAssetPath("/wordly/app-icon.png")} alt="" />}{product.name}</h3><p className="product-tagline">{product.eyebrow}</p><p>{product.description}</p><span className="card-link">Conheça o {product.name} <Arrow /></span></div>
       </Link>)}
     </section></Reveal>
 
