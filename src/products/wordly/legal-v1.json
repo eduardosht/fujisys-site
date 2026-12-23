@@ -1,0 +1,149 @@
+{
+  "edition": "Versão 1.0  •  22 de dezembro de 2026",
+  "terms": {
+    "title": "Termos de uso",
+    "file": "terms-of-use-v1.pdf",
+    "intro": "O que está incluído, como funciona a assinatura e quais escolhas você pode fazer.",
+    "pages": [
+      {
+        "title": "Sua conta e seu plano",
+        "sections": [
+          [
+            "Quem oferece o Wordly",
+            "O Wordly é um aplicativo educativo oferecido por Eduardo Shoiti Fujiwara, pessoa física, sob a marca FujiSys. Endereço para correspondência: Rua Conselheiro Brotero, 717, São Paulo - SP, CEP 01232-011. Estes Termos regem o uso do aplicativo no Brasil. Para falar sobre sua conta ou comunicar um problema, escreva para contato@fujisys.com.br."
+          ],
+          [
+            "Cadastro e acesso",
+            "Para criar uma conta, informe um nome ou apelido, aceite estes Termos e confirme a leitura da Política de privacidade. Use seu e-mail ou faça login com Google ou Apple. Proteja suas credenciais e avise o suporte se suspeitar de acesso indevido. Se você precisar de representação ou assistência legal, faça o cadastro com seu responsável."
+          ],
+          [
+            "O que é grátis",
+            "Você pode usar Descobrir, ajustar interesses e guardar palavras em listas de Favoritas. Escolher “Continuar grátis” não inicia uma assinatura, um teste com renovação ou qualquer cobrança."
+          ],
+          [
+            "O que o Premium libera",
+            "A Jornada inclui desafios, histórias e prática. O Premium libera também widgets na Tela Bloqueada e na Tela de Início. Você adiciona cada widget no aparelho. O sistema controla o espaço e a frequência das atualizações. Lembretes dependem da sua autorização. É preciso ter um aparelho compatível e conexão periódica para validar o acesso."
+          ]
+        ]
+      },
+      {
+        "title": "Compras e cancelamento",
+        "sections": [
+          [
+            "Antes de assinar",
+            "Na App Store brasileira, os planos custam R$ 9,90 por mês ou R$ 79,90 por ano, com pagamento anual em parcela única. Eles liberam os mesmos recursos. Confira o preço, a duração e o início da cobrança na confirmação da loja. A Apple processa a compra pela sua Conta Apple."
+          ],
+          [
+            "Teste e renovação",
+            "A Apple determina a elegibilidade para os 7 dias grátis. Quando a oferta aparecer e você confirmar, a primeira cobrança ocorre ao fim do teste, salvo cancelamento. Sem a oferta, a cobrança ocorre na confirmação. A renovação é automática por períodos iguais ao contratado."
+          ],
+          [
+            "Cancelar, restaurar ou pedir reembolso",
+            "Para evitar a próxima cobrança, cancele pelo menos 24 horas antes do fim do teste ou período atual. No iPhone, acesse Ajustes, seu nome e Assinaturas. Apagar o app ou encerrar a conta não cancela o plano. A loja indica quando termina o acesso. Depois disso, os recursos gratuitos continuam disponíveis.",
+            "Para restaurar, entre com a Conta Apple da compra e use “Restaurar compra” no Wordly. Solicite reembolso em reportaproblem.apple.com. Seus direitos previstos na legislação brasileira permanecem válidos."
+          ],
+          [
+            "Seus dados e o conteúdo",
+            "A restauração recupera a assinatura. Listas e progresso locais podem se perder ao excluir o aplicativo ou trocar de aparelho. As sugestões têm finalidade educativa e podem conter imprecisões. Você pode compartilhar cartões pelo app. Respeite os direitos de terceiros e não interfira no serviço nem redistribua o catálogo sem autorização."
+          ]
+        ]
+      },
+      {
+        "title": "Uso responsável e suporte",
+        "sections": [
+          [
+            "Licença do aplicativo",
+            "No iOS, a licença de uso do software segue o contrato padrão da Apple, disponível em www.apple.com/legal/internet-services/itunes/dev/stdeula/. Estes Termos complementam a licença quanto aos serviços do Wordly e não afastam direitos garantidos por lei."
+          ],
+          [
+            "Segurança e encerramento",
+            "Você pode parar de usar o aplicativo a qualquer momento. Para solicitar o encerramento da conta e a eliminação dos dados aplicáveis, escreva ao suporte. A Política de privacidade explica quais registros podem precisar ser conservados. Para excluir dados locais, remova o aplicativo do aparelho.",
+            "Podemos restringir o acesso em caso de fraude, abuso ou risco à segurança, na medida necessária para proteger o serviço e seus usuários. Se acreditar que houve um erro, entre em contato para pedir uma revisão."
+          ],
+          [
+            "Atualizações e disponibilidade",
+            "O catálogo, os exercícios e recursos podem mudar. Manutenção, indisponibilidade de terceiros e restrições do aparelho podem afetar o funcionamento. Alterações relevantes nas condições serão comunicadas no app ou pelo canal cadastrado. Quando necessário, solicitaremos novo aceite."
+          ],
+          [
+            "Direitos e atendimento",
+            "Aplicam-se as leis brasileiras, inclusive as regras de proteção do consumidor e de dados pessoais. Você pode recorrer aos órgãos competentes e ao foro previsto em lei. Para dúvidas sobre os Termos, privacidade, correções de conteúdo ou acesso à conta, escreva para contato@fujisys.com.br. Não envie senhas ou códigos de verificação."
+          ]
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "file": "privacy-policy-v1.pdf",
+    "intro": "Quais dados usamos no Wordly, para quê e como exercer seus direitos.",
+    "pages": [
+      {
+        "title": "Conta e aprendizado",
+        "sections": [
+          [
+            "Responsável pelos dados",
+            "O controlador é Eduardo Shoiti Fujiwara, pessoa física, sob a marca FujiSys, com endereço na Rua Conselheiro Brotero, 717, São Paulo - SP, CEP 01232-011. Para exercer direitos ou tirar dúvidas sobre o tratamento de dados no Wordly, escreva para contato@fujisys.com.br com o assunto “Privacidade Wordly”."
+          ],
+          [
+            "Cadastro, autenticação e segurança",
+            "Usamos nome ou apelido, e-mail, identificador da conta, provedor, versão dos documentos e data e hora do aceite para criar a conta, autenticar você e registrar as condições aceitas. A autenticação usa o Supabase. Se escolher Google ou Apple, o provedor compartilha os dados de identificação autorizados. A Apple pode fornecer um e-mail privado.",
+            "No cadastro por e-mail, o serviço de autenticação processa a senha. A Resend auxilia na entrega de mensagens de confirmação e recuperação. Esses serviços podem registrar endereço IP, horário, informações técnicas e resultado da tentativa para segurança e diagnóstico."
+          ],
+          [
+            "Recomendações e progresso",
+            "O objetivo, os interesses, as palavras conhecidas e as avaliações de dificuldade orientam a seleção de palavras. O aplicativo guarda listas, palavras ocultas, horários e progresso da Jornada no aparelho. Com o catálogo local, o perfil de aprendizado é processado no dispositivo. Em versões conectadas ao servidor Wordly, dados do perfil e de preferências podem ser enviados para gerar recomendações e agendas."
+          ],
+          [
+            "Controle sobre a personalização",
+            "Você pode mudar objetivo e interesses nos Ajustes, refazer o perfil em Descobrir e editar suas listas. As sugestões são educativas. Não usamos as respostas para decidir preços ou criar perfis de publicidade."
+          ]
+        ]
+      },
+      {
+        "title": "Serviços e permissões",
+        "sections": [
+          [
+            "Assinatura e compras",
+            "A Apple processa o pagamento. O Wordly não recebe os dados do cartão. Para validar o Premium, restaurar compras e acompanhar renovações, o RevenueCat processa um identificador de instalação, dados técnicos e informações de compra, como produto, transação, validade e situação da assinatura."
+          ],
+          [
+            "Widgets e notificações",
+            "Os widgets recebem no aparelho uma seleção de palavras, horários, aparência e validade do acesso. Quem vê sua tela pode ler o conteúdo. Remova os widgets ou ajuste as prévias do sistema para ocultá-lo.",
+            "Lembretes são opcionais. Quando locais, o aparelho faz o agendamento. Se houver entrega remota, o serviço usa o identificador da instalação, o token de notificação, horários e identificadores das palavras com o serviço de notificações da Apple. Você pode desativar os avisos nos Ajustes."
+          ],
+          [
+            "Suporte e compartilhamento",
+            "Quando você nos escreve, usamos seu e-mail, mensagem e anexos para responder e investigar problemas. O compartilhamento de cartões é iniciado por você. O aplicativo ou destinatário escolhido recebe o conteúdo e pode tratá-lo segundo suas próprias regras."
+          ],
+          [
+            "Operadores e outros países",
+            "Prestadores de autenticação, e-mail, pagamentos e infraestrutura podem processar dados fora do Brasil, inclusive nos Estados Unidos. Transferências internacionais exigem uma hipótese legal e um mecanismo válido segundo a LGPD e as normas da ANPD. Consulte o canal de privacidade para informações sobre destinos e garantias aplicáveis. Podemos fornecer dados a autoridades quando houver obrigação legal. Não vendemos dados pessoais."
+          ]
+        ]
+      },
+      {
+        "title": "Seus direitos e escolhas",
+        "sections": [
+          [
+            "Fundamentos e limites",
+            "Para prestar o serviço e administrar a assinatura, usamos a execução do contrato e medidas solicitadas antes da contratação. Obrigações legais e o exercício regular de direitos justificam determinados registros. Para segurança e prevenção de abuso, avaliamos o legítimo interesse, a necessidade e o impacto sobre você.",
+            "A leitura desta política não autoriza usos genéricos. Quando o tratamento depender de consentimento, pediremos autorização específica e você poderá revogá-la. No tratamento de dados de crianças e adolescentes, prevalece o melhor interesse. Quando exigido, é necessário o consentimento específico do responsável legal."
+          ],
+          [
+            "Conservação e exclusão",
+            "Mantemos os dados de conta enquanto necessários para prestar o serviço. Registros de atendimento e segurança são mantidos pelo tempo necessário para resolver solicitações e incidentes. Após o encerramento, eliminamos ou anonimizamos os dados, salvo conservação permitida em lei, por exemplo para cumprir obrigações ou defender direitos nos prazos aplicáveis.",
+            "Apagar o aplicativo remove os dados locais de aprendizado. Para excluir a conta, contate o suporte. O cancelamento da assinatura deve ser feito separadamente na loja."
+          ],
+          [
+            "Pedidos de privacidade",
+            "Você pode solicitar confirmação, acesso, correção, informação sobre compartilhamento, portabilidade, anonimização, bloqueio ou eliminação nas condições legais. Pode ainda se opor a tratamento irregular, pedir revisão de decisões automatizadas que afetem seus interesses e consultar as consequências de negar o consentimento."
+          ],
+          [
+            "Como solicitar",
+            "Escreva gratuitamente para contato@fujisys.com.br. Indique o Wordly e seu pedido. Podemos pedir dados mínimos para confirmar a identidade. Nunca envie a senha. Também é possível apresentar petição à ANPD e recorrer aos órgãos de defesa do consumidor. Mudanças relevantes nesta política serão comunicadas no app ou pelo canal cadastrado."
+          ]
+        ]
+      }
+    ]
+  }
+}

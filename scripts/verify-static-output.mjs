@@ -17,6 +17,8 @@ const expectedFiles = [
   "wordly/support/index.html",
   "wordly/privacy/index.html",
   "wordly/terms/index.html",
+  "wordly/legal/terms-of-use-v1.pdf",
+  "wordly/legal/privacy-policy-v1.pdf",
 
   "index.html",
   "privacy/index.html",

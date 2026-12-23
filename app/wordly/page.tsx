@@ -46,6 +46,7 @@ export default function Page() {
     <section className={styles.plans} aria-labelledby="premium">
       <div><p className="section-index">Wordly Premium</p><h2 id="premium">Uma assinatura, dois ritmos.</h2></div>
       <div>
+        <p>Descubra palavras e crie listas de favoritas gratuitamente. O Premium libera a Jornada e os widgets da Tela Bloqueada e da Tela de Início.</p>
         <p><strong>R$ 9,90 por mês</strong> ou <strong>R$ 79,90 por ano</strong>, com cobrança anual em parcela única. Os dois planos dão acesso aos mesmos recursos.</p>
         <p>Quem tem direito à oferta pode experimentar por 7 dias grátis. A assinatura se renova automaticamente. Para evitar a cobrança, cancele pelo menos 24 horas antes do fim do período.</p>
         <Link href={product.linkRoutes.terms()}>Ver condições da assinatura ↗</Link>
@@ -54,8 +55,8 @@ export default function Page() {
     <section className="official-links">
       <div><p className="eyebrow">Wordly</p><h2>Informações oficiais</h2></div>
       <div className="link-list">
-        <Link href={product.linkRoutes.terms()}>Termos de uso ↗</Link>
-        <Link href={product.linkRoutes.privacy()}>Política de privacidade ↗</Link>
+        <Link href={product.linkRoutes.terms()}>Termos de uso · HTML e PDF ↗</Link>
+        <Link href={product.linkRoutes.privacy()}>Política de privacidade · HTML e PDF ↗</Link>
         <Link href={product.linkRoutes.support()}>Suporte do Wordly ↗</Link>
       </div>
     </section>

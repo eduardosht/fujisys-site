@@ -14,7 +14,7 @@ export default function Page() {
     </section>
     <section>
       <h2>Como coloco uma palavra na tela bloqueada?</h2>
-      <p>Abra o Wordly e conclua a configuração inicial. Na tela bloqueada do iPhone, toque e segure o fundo, escolha Personalizar e selecione a tela bloqueada. Toque na área abaixo do relógio, procure Wordly e escolha Português ou Tecnologia. Conclua a personalização.</p>
+      <p>Os widgets da Tela Bloqueada e da Tela de Início fazem parte do Premium. Abra o Wordly e conclua a configuração inicial. Na tela bloqueada do iPhone, toque e segure o fundo, escolha Personalizar e selecione a tela bloqueada. Toque na área abaixo do relógio, procure Wordly e escolha Português ou Tecnologia. Conclua a personalização.</p>
       <p>Na tela de início, toque e segure uma área vazia, escolha Editar e depois Adicionar Widget. Procure Wordly, escolha o formato e confirme.</p>
     </section>
     <section>
@@ -23,7 +23,7 @@ export default function Page() {
     </section>
     <section>
       <h2>Como ajusto as palavras e os lembretes?</h2>
-      <p>Em Descobrir, toque em Refazer objetivo para mudar interesses e nível. Em Ajustes, procure Palavra do dia para configurar o lembrete. Você também pode desativar os avisos nos ajustes de notificações do iOS.</p>
+      <p>Nos Ajustes, escolha seu objetivo e seus temas de interesse. Para recalibrar o nível, toque em Refazer objetivo em Descobrir. Em Ajustes, procure Palavra do dia para configurar o lembrete. Você também pode desativar os avisos nos ajustes de notificações do iOS.</p>
     </section>
     <section>
       <h2>Como recupero o Premium?</h2>
